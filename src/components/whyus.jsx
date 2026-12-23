@@ -38,7 +38,7 @@ export default function WhyUs() {
                 >
                     <span className="badge-logo mb-4">Why Partner With Us</span>
                     <h2 className="font-heading text-3xl md:text-5xl font-extrabold text-[#0A1628] mb-4">
-                        Why Choose <span className="text-gradient-logo font-black">Trucore Technologies?</span>
+                        Why Choose <span className="text-gradient-logo font-black">Trucore Technology?</span>
                     </h2>
                     <p className="text-lg text-textMuted max-w-2xl mx-auto leading-relaxed">
                         We leverage senior engineering talent and agile execution to craft scalable software systems globally.

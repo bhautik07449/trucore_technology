@@ -13,8 +13,8 @@ export default function ServiceDetails() {
   return (
     <>
       <Helmet>
-        <title>Trucore Technologies | {data?.title || "Enterprise Service"}</title>
-        <meta name="description" content={`Explore ${data?.title} capabilities engineered by Trucore Technologies for modern enterprises.`} />
+        <title>Trucore Technology | {data?.title || "Enterprise Service"}</title>
+        <meta name="description" content={`Explore ${data?.title} capabilities engineered by Trucore Technology for modern enterprises.`} />
         <link rel="canonical" href={`https://www.trucoretechnology.com/service/${serviceName}`} />
       </Helmet>
 

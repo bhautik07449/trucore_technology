@@ -49,8 +49,8 @@ export default function Contact() {
     return (
         <>
             <Helmet>
-                <title>Trucore Technologies | Contact & Project Inquiry</title>
-                <meta name="description" content="Get in touch with Trucore Technologies. Consult with AI engineers, request custom web & mobile software estimates." />
+                <title>Trucore Technology | Contact & Project Inquiry</title>
+                <meta name="description" content="Get in touch with Trucore Technology. Consult with AI engineers, request custom web & mobile software estimates." />
                 <link rel="canonical" href="https://www.trucoretechnology.com/contact" />
             </Helmet>
 
@@ -182,7 +182,7 @@ export default function Contact() {
                         className="rounded-3xl overflow-hidden border border-[#0066FF]/20 shadow-2xl p-2 bg-[#FAFCFF]"
                     >
                         <iframe
-                            title="Trucore Technologies Location Map"
+                            title="Trucore Technology Location Map"
                             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3719.2168809454342!2d72.90068787530629!3d21.22324668047522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04563b5cc7cfb%3A0xb4efc89904fdbc2d!2sRaj%20Imperia!5e0!3m2!1sen!2sin!4v1785084330754!5m2!1sen!2sin"
                             width="100%"
                             height="440"

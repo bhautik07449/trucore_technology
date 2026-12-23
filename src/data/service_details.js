@@ -314,7 +314,7 @@ export const serviceData = [
   image: dotnet,
   title: ".NET Development Services for Secure, Scalable & Enterprise-Grade Applications",
   description: [
-    "We provide .NET development services to build secure, scalable, and high-performance applications tailored to modern business needs. Our solutions leverage the power of Microsoft technologies to deliver reliable and maintainable software for web, desktop, and enterprise systems.",
+    "We provide .NET development services to build secure, scalable, and high-performance applications tailored to modern business needs. Our solutions leverage the power of Microsoft technology to deliver reliable and maintainable software for web, desktop, and enterprise systems.",
     "From custom application development to API integration and system modernization, we create robust solutions using .NET Core and related frameworks. Our goal is to ensure performance, security, and seamless integration across your digital ecosystem.",
   ],
   item: {
@@ -467,7 +467,7 @@ export const serviceData = [
     image: java,
     title: "Custom Java Development Services for Businesses",
     description: [
-      "Unlock new possibilities with Java web development services that empower enterprises and startups alike. At Budventure Technologies Pvt. Ltd., we build Java-based applications, Java backend development systems, enterprise Java solutions, and API-driven applications that deliver real performance and stability. Whether you’re a business in the United States or India, our Java developers design custom Java solutions that balance speed, security, and reliability. With years of proven experience in Java web development, we help companies scale operations, modernize legacy systems, and build digital platforms that their users trust.",
+      "Unlock new possibilities with Java web development services that empower enterprises and startups alike. At Budventure Technology Pvt. Ltd., we build Java-based applications, Java backend development systems, enterprise Java solutions, and API-driven applications that deliver real performance and stability. Whether you’re a business in the United States or India, our Java developers design custom Java solutions that balance speed, security, and reliability. With years of proven experience in Java web development, we help companies scale operations, modernize legacy systems, and build digital platforms that their users trust.",
       "Our Java web development company helps U.S. and Indian businesses build custom Java applications that combine security, reliability, and real-world performance. Our team uses frameworks like Spring Boot, Hibernate, and Jakarta EE to create apps that perform under load. From responsive web portals to complex enterprise systems, we code with clarity, maintainability, and efficiency in mind, every line of code delivering business value.",
     ],
     item: {

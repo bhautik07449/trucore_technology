@@ -61,7 +61,7 @@ export default function AboutCompany() {
                         <div className="relative rounded-3xl p-3 bg-gradient-to-br from-[#0066FF]/20 via-[#00B4D8]/10 to-transparent shadow-xl border border-[#0066FF]/15">
                             <img
                                 src={aboutVisual}
-                                alt="About Trucore Technologies — Corporate Software Engineering"
+                                alt="About Trucore Technology — Corporate Software Engineering"
                                 width="550"
                                 height="450"
                                 loading="lazy"

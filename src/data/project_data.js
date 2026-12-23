@@ -92,8 +92,8 @@ export const projects = [
     image: vastuThumb,
     detailImage: vastuDetail,
     thumbBg: "#F0EAE0",
-    description: "A visually stunning e-commerce platform for premium furniture. Built with modern web technologies to provide a seamless shopping experience.",
-    longDescription: "Vastu Woods is a premium e-commerce platform designed to showcase and sell luxury furniture.\n\nBuilt with modern web technologies, this platform offers a seamless shopping experience, featuring high-quality image galleries, responsive design across desktop and mobile devices, and intuitive navigation.\n\nThe project perfectly captures the brand's ethos of timeless elegance and functional comfort, with features like advanced product filtering, category-based browsing, and a smooth checkout process.",
+    description: "A visually stunning e-commerce platform for premium furniture. Built with modern web technology to provide a seamless shopping experience.",
+    longDescription: "Vastu Woods is a premium e-commerce platform designed to showcase and sell luxury furniture.\n\nBuilt with modern web technology, this platform offers a seamless shopping experience, featuring high-quality image galleries, responsive design across desktop and mobile devices, and intuitive navigation.\n\nThe project perfectly captures the brand's ethos of timeless elegance and functional comfort, with features like advanced product filtering, category-based browsing, and a smooth checkout process.",
     link: "https://vastu.trucoretechnology.com",
   },
   {

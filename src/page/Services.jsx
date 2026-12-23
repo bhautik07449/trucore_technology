@@ -25,8 +25,8 @@ export default function ServiceSection() {
     return (
         <>
             <Helmet>
-                <title>Trucore Technologies | Enterprise Services & AI Solutions</title>
-                <meta name="description" content="Discover enterprise software services by Trucore Technologies: AI agents, web engineering, mobile apps, ERP systems & cloud microservices." />
+                <title>Trucore Technology | Enterprise Services & AI Solutions</title>
+                <meta name="description" content="Discover enterprise software services by Trucore Technology: AI agents, web engineering, mobile apps, ERP systems & cloud microservices." />
                 <link rel="canonical" href="https://www.trucoretechnology.com/service" />
             </Helmet>
 
@@ -57,7 +57,7 @@ export default function ServiceSection() {
                             </h1>
 
                             <p className="text-base sm:text-lg text-textMuted leading-relaxed mb-8 max-w-2xl font-normal">
-                                At <strong className="text-[#031B4E] font-semibold">Trucore Technologies</strong>, we build mission-critical digital products that optimize enterprise workflows, accelerate market launch, and drive measurable revenue growth.
+                                At <strong className="text-[#031B4E] font-semibold">Trucore Technology</strong>, we build mission-critical digital products that optimize enterprise workflows, accelerate market launch, and drive measurable revenue growth.
                             </p>
 
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">

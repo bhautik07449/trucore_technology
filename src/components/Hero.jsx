@@ -27,7 +27,7 @@ const Hero = () => {
   const [copied, setCopied] = useState(false);
 
   const marqueeItemsRow1 = [
-    "TRUCORE TECHNOLOGIES",
+    "TRUCORE TECHNOLOGY",
     "SOFTWARE ENGINEERING",
     "AI & CLOUD SYSTEMS",
     "ENTERPRISE SOLUTIONS",
@@ -175,7 +175,7 @@ export default function App() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-base sm:text-xl text-[#475569] mb-8 max-w-2xl leading-relaxed font-normal"
         >
-          At <strong className="text-[#031B4E] font-semibold">Trucore Technologies</strong>, we design, build, and scale mission-critical software engines, cloud platforms, and custom AI tools for growing enterprises.
+          At <strong className="text-[#031B4E] font-semibold">Trucore Technology</strong>, we design, build, and scale mission-critical software engines, cloud platforms, and custom AI tools for growing enterprises.
         </motion.p>
 
         {/* Action CTA Buttons */}

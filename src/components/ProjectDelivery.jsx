@@ -60,7 +60,7 @@ export default function ProjectDelivery() {
                                 <span className="text-gradient-logo font-black">Vision Into Reality</span>
                             </h2>
                             <p className="text-lg text-textMuted mb-10 max-w-xl leading-relaxed">
-                                At Trucore Technologies, we don't just write code—we deliver measurable business impact through engineered precision, continuous delivery, and robust quality control.
+                                At Trucore Technology, we don't just write code—we deliver measurable business impact through engineered precision, continuous delivery, and robust quality control.
                             </p>
 
                             <div className="space-y-6">

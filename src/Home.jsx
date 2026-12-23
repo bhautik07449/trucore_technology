@@ -14,13 +14,13 @@ export default function Home() {
     return (
         <>
             <Helmet>
-                <title>Trucore Technologies | Autonomous AI & Full-Stack Web/App Company</title>
-                <meta name="description" content="Trucore Technologies engineers custom AI solutions, Next.js web applications, mobile apps, and enterprise ERP systems globally." />
-                <meta name="keywords" content="AI development, custom software, web app development, mobile app development, Trucore Technologies" />
+                <title>Trucore Technology | Autonomous AI & Full-Stack Web/App Company</title>
+                <meta name="description" content="Trucore Technology engineers custom AI solutions, Next.js web applications, mobile apps, and enterprise ERP systems globally." />
+                <meta name="keywords" content="AI development, custom software, web app development, mobile app development, Trucore Technology" />
 
                 <link rel="canonical" href="https://www.trucoretechnology.com/" />
 
-                <meta property="og:title" content="Trucore Technologies | AI & Full-Stack Engineering" />
+                <meta property="og:title" content="Trucore Technology | AI & Full-Stack Engineering" />
                 <meta property="og:description" content="Custom software, autonomous AI systems, and web apps for modern enterprises." />
                 <meta property="og:type" content="website" />
                 <meta property="og:url" content="https://www.trucoretechnology.com/" />

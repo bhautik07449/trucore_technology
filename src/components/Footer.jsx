@@ -79,7 +79,7 @@ const Footer = () => {
             <Link to="/" className="inline-block">
               <img 
                 src={footerLogo} 
-                alt="Trucore Technologies Logo" 
+                alt="Trucore Technology Logo" 
                 loading="lazy" 
                 decoding="async" 
                 className="h-10 sm:h-12 w-auto mb-6 object-contain transition-transform duration-300 hover:scale-[1.02] origin-left" 
@@ -179,7 +179,7 @@ const Footer = () => {
         <div className="border-t border-white/10 pt-8 mt-4">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-400 text-sm text-center md:text-left">
-              © {new Date().getFullYear()} Trucore Technologies. All rights reserved.
+              © {new Date().getFullYear()} Trucore Technology. All rights reserved.
             </p>
             <div className="flex items-center space-x-6">
               <Link

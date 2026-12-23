@@ -7,7 +7,7 @@ export default function NotFound() {
   return (
     <div className="min-h-screen bg-[#FAFCFF] flex items-center justify-center pt-28 pb-20 px-4 relative overflow-hidden">
       <Helmet>
-        <title>404 - Page Not Found | Trucore Technologies</title>
+        <title>404 - Page Not Found | Trucore Technology</title>
         <meta name="description" content="The page you are looking for does not exist or has been moved." />
       </Helmet>
 

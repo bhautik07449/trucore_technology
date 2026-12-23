@@ -66,7 +66,7 @@ const Navbar = () => {
           <NavLink to="/" className="flex items-center py-1">
             <motion.img
               src={logo}
-              alt="Trucore Technologies Logo"
+              alt="Trucore Technology Logo"
               loading="eager"
               decoding="async"
               className="h-10 sm:h-12 w-auto object-contain transition-all duration-300 hover:scale-[1.02] origin-left"
@@ -222,7 +222,7 @@ const Navbar = () => {
             >
               {/* Drawer Header */}
               <div className="flex items-center justify-between px-5 py-4 border-b-2 border-[#1e68ff]/20">
-                <img src={logo} alt="Trucore Technologies Logo" className="h-9 w-auto object-contain" />
+                <img src={logo} alt="Trucore Technology Logo" className="h-9 w-auto object-contain" />
                 <button
                   onClick={() => setIsOpen(false)}
                   aria-label="Close navigation menu"
